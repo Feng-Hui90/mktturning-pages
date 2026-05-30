@@ -23,20 +23,20 @@
 </div>
 
 <h2>Getting Started</h2>
-<p>MktTurning requires a user-configured data source to function:</p>
+<p>MktTurning requires a configured data source to function:</p>
 <ol>
     <li>Open the app → Settings tab</li>
-    <li>Select a data source (LongPort, Yahoo Finance, TwelveData, or Polygon)</li>
+    <li>Select a data source (MktTurning Cloud, LongPort, Yahoo Finance, Polygon, or Databento)</li>
     <li>Enter your API credentials (if required)</li>
     <li>Return to the Signals tab — data will begin loading</li>
 </ol>
-<p>Yahoo Finance works without an API key (delayed ~15 min). For real-time data and options chain, LongPort is recommended.</p>
+<p>MktTurning Cloud works without a third-party API key. Yahoo Finance works without an API key but is delayed. For broker portfolio features, LongPort is recommended.</p>
 
 <h2>FAQ</h2>
 
 <div class="faq">
 <strong>Q: Why is the app showing no data?</strong>
-You need to configure a data source in Settings first. The app has no built-in data feed.
+You need to choose a data source in Settings first. MktTurning Cloud includes a 7-day trial; lifetime unlock includes 2 months of cloud access; ongoing cloud access after that requires a monthly subscription. Third-party sources may require your own provider credentials.
 </div>
 
 <div class="faq">
@@ -65,8 +65,13 @@ Settings → Language. The app will restart to apply the change.
 </div>
 
 <div class="faq">
+<strong>Q: Does the Mac app support Intel Macs?</strong>
+No. The Mac app supports Apple Silicon Macs only (M1 or later) running macOS 14 or newer.
+</div>
+
+<div class="faq">
 <strong>Q: Is my API key safe?</strong>
-Yes. API keys are stored locally on your device only. They are never transmitted to us. We have no servers.
+Third-party API credentials are stored in the device Keychain and are used only to connect to the provider you selected. They are not sent to MktTurning Cloud. If you choose MktTurning Cloud, the app contacts our server using an app token instead of a third-party API key.
 </div>
 
 <h2>Contact</h2>
@@ -76,7 +81,7 @@ Yes. API keys are stored locally on your device only. They are never transmitted
 <ul>
     <li>iOS 17+ (iPhone)</li>
     <li>iPadOS 17+ (iPad)</li>
-    <li>macOS 14+ (Apple Silicon)</li>
+    <li>macOS 14+ on Apple Silicon Macs (M1 or later). Intel Macs are not supported.</li>
 </ul>
 
 </body>
